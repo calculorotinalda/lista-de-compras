@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Lista de Compras",
+    "slug": "lista-de-compras",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "listadecompras",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D2B2B"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.listadecompras",
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Precisamos de acesso ao reconhecimento de voz para adicionar itens por microfone.",
+        "NSMicrophoneUsageDescription": "Precisamos de acesso ao microfone para adicionar itens por voz."
+      }
+    },
+    "android": {
+      "package": "com.listadecompras",
+      "permissions": ["RECORD_AUDIO"],
+      "adaptiveIcon": {
+        "backgroundColor": "#0D2B2B",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://replit.com/"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser",
+      "expo-speech-recognition"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
